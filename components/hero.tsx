@@ -53,10 +53,11 @@ export function Hero() {
             <div className="relative w-[500px] h-[500px] flex items-center justify-center">
               <div className="absolute inset-0 bg-primary/5 rounded-full animate-pulse" />
               <div className="w-80 h-80 bg-foreground flex items-center justify-center relative overflow-hidden group">
-                <div className="absolute inset-0 bg-primary opacity-0 group-hover:opacity-100 transition-opacity duration-700" />
-                <span className="text-background text-9xl font-black relative z-10 transition-transform group-hover:scale-110 duration-700">
+                <div className="absolute inset-0 bg-primary opacity-0  transition-opacity duration-700" />
+                 <img src="/ryo1.png" alt="" /> 
+                {/* <span className="text-background text-9xl font-black relative z-10 transition-transform group-hover:scale-110 duration-700">
                   領
-                </span>
+                </span>  */}
                 <div className="absolute top-0 right-0 w-20 h-20 bg-primary flex items-center justify-center">
                   <div className="w-4 h-4 bg-background rounded-full" />
                 </div>
